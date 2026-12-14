@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "QOOK — Modern QR Ordering & Kitchen Operations",
+  title: "BRINE — Modern QR Ordering & Kitchen Operations",
   description:
     "Artfully designed QR table ordering, real-time Kitchen Display System (KDS), and floor control for modern hospitality.",
 };

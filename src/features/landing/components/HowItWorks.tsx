@@ -53,7 +53,7 @@ export function HowItWorks() {
                     type="button"
                     onClick={() => pickStep(i)}
                     aria-current={isActive ? "step" : undefined}
-                    className={`group relative w-full rounded-2xl border px-5 py-3.5 text-left transition-all duration-300 ${
+                    className={`group relative w-full rounded-lg border px-5 py-3.5 text-left transition-all duration-300 ${
                       isActive
                         ? "paper-card border-teal-200/70 py-4.5 shadow-[0_18px_40px_-18px_rgba(15,118,110,0.16)]"
                         : "border-transparent hover:bg-white/60"
@@ -61,7 +61,7 @@ export function HowItWorks() {
                   >
                     <div className="flex items-start gap-4">
                       <span
-                        className={`relative z-10 mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full font-mono text-[11px] font-semibold transition-all duration-300 ${
+                        className={`relative z-10 mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-md font-mono text-[11px] font-semibold transition-all duration-300 ${
                           isActive
                             ? "bg-[#0f766e] text-white ring-4 ring-[#f0fdfa] shadow-[0_4px_12px_-2px_rgba(15,118,110,0.45)]"
                             : "border border-slate-200 bg-[#f7faf9] text-slate-400 group-hover:border-teal-200 group-hover:bg-white group-hover:text-[#0f766e]"

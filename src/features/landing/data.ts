@@ -4,11 +4,7 @@ import cookArt from "../../../public/images/steps/cook.jpg";
 import orderArt from "../../../public/images/steps/order.jpg";
 import scanArt from "../../../public/images/steps/scan.jpg";
 import serveArt from "../../../public/images/steps/serve.jpg";
-import {
-  FlameIcon,
-  LayoutGridIcon,
-  UsersTableIcon,
-} from "@/components/ui/Icons";
+import { ConciergeBell, Flame, LayoutGrid } from "lucide-react";
 
 export type StepId = "scan" | "order" | "cook" | "serve";
 
@@ -87,7 +83,7 @@ export const WORKSPACES: WorkspaceItem[] = [
     description:
       "Design dynamic menus, generate table QR codes, manage staff roles, and monitor real-time shift revenue.",
     pills: ["Menu Studio", "QR Generator", "Analytics"],
-    Icon: LayoutGridIcon,
+    Icon: LayoutGrid,
     image: scanArt,
   },
   {
@@ -97,7 +93,7 @@ export const WORKSPACES: WorkspaceItem[] = [
     description:
       "Stream incoming QR orders into station-routed KDS tickets with live prep timers and one-tap bump alerts.",
     pills: ["Station Routing", "Prep Timers", "86'd Sync"],
-    Icon: FlameIcon,
+    Icon: Flame,
     image: cookArt,
   },
   {
@@ -107,7 +103,7 @@ export const WORKSPACES: WorkspaceItem[] = [
     description:
       "Track live table occupancy, respond to guest QR requests, edit active checks, and turn tables faster.",
     pills: ["Floor Matrix", "Table Sessions", "Ready Alerts"],
-    Icon: UsersTableIcon,
+    Icon: ConciergeBell,
     image: serveArt,
   },
 ];

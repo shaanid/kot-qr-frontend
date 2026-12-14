@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowRightIcon } from "@/components/ui/Icons";
+import { ArrowRight } from "lucide-react";
 import heroArt from "../../../../public/images/hero.jpg";
 
 export function Hero() {
@@ -17,7 +17,7 @@ export function Hero() {
             style={{ animationDelay: "110ms" }}
             className="animate-hero-reveal mt-6 max-w-md text-base leading-7 text-slate-600 sm:text-lg"
           >
-            QOOK unites guest table QR ordering, real-time kitchen tickets, and
+            BRINE unites guest table QR ordering, real-time kitchen tickets, and
             floor staff coordination inside one calm, modern hospitality
             platform.
           </p>
@@ -28,14 +28,14 @@ export function Hero() {
           >
             <a
               href="#workspaces"
-              className="group inline-flex items-center gap-2 rounded-full bg-[#0f766e] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_12px_28px_-8px_rgba(15,118,110,0.45)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#115e59] active:scale-[0.98]"
+              className="group inline-flex items-center gap-2 rounded-lg bg-[#0f766e] px-5 py-2.5 text-sm font-semibold text-white shadow-[0_8px_20px_-6px_rgba(15,118,110,0.38)] ring-1 ring-[#0f766e] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#115e59] active:scale-[0.98]"
             >
               Choose Workspace
-              <ArrowRightIcon className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5" />
+              <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5" />
             </a>
             <a
               href="#live-flow"
-              className="rounded-full border border-slate-200/90 bg-white/95 px-7 py-3.5 text-sm font-semibold text-[#0f293a] transition-all duration-300 hover:-translate-y-0.5 hover:bg-white active:scale-[0.98]"
+              className="rounded-lg border border-slate-200 bg-white/95 px-5 py-2.5 text-sm font-semibold text-[#0f293a] shadow-2xs transition-all duration-200 hover:-translate-y-0.5 hover:border-slate-300 hover:bg-white active:scale-[0.98]"
             >
               See how it works
             </a>

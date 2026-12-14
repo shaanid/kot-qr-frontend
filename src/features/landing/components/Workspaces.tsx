@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRightIcon } from "@/components/ui/Icons";
+import { ArrowRight } from "lucide-react";
 import { Reveal } from "@/components/ui/Reveal";
 import { WORKSPACES } from "../data";
 
@@ -35,7 +35,7 @@ export function Workspaces() {
               <Link
                 href={ws.href}
                 prefetch={false}
-                className="paper-card group relative flex w-full flex-col justify-between overflow-hidden rounded-[2rem] p-8 ring-1 ring-slate-900/[0.03] transition-all duration-300 hover:-translate-y-1.5 hover:border-teal-200/90 hover:shadow-[0_28px_64px_-20px_rgba(15,118,110,0.18)]"
+                className="paper-card group relative flex w-full flex-col justify-between overflow-hidden rounded-xl p-8 ring-1 ring-slate-900/[0.04] transition-all duration-300 hover:-translate-y-1.5 hover:border-teal-200/90 hover:shadow-[0_28px_64px_-20px_rgba(15,118,110,0.18)]"
               >
                 {/* Faded watercolor graphic backdrop — kept in upper-right */}
                 <div
@@ -53,7 +53,7 @@ export function Workspaces() {
 
                 <div className="relative z-10">
                   <div className="flex items-center gap-3">
-                    <span className="flex h-10 w-10 items-center justify-center rounded-2xl border border-teal-100/90 bg-white/95 text-[#0f766e] shadow-xs transition-colors duration-300 group-hover:border-[#0f766e] group-hover:bg-[#0f766e] group-hover:text-white">
+                    <span className="flex h-10 w-10 items-center justify-center rounded-lg border border-teal-100/90 bg-white/95 text-[#0f766e] shadow-xs transition-colors duration-300 group-hover:border-[#0f766e] group-hover:bg-[#0f766e] group-hover:text-white">
                       <Icon className="h-4 w-4" />
                     </span>
                     <div className="flex items-baseline gap-2">
@@ -96,8 +96,8 @@ export function Workspaces() {
                     <span className="text-sm font-semibold text-[#0f293a] transition-colors group-hover:text-[#0f766e]">
                       Enter {ws.role} Portal
                     </span>
-                    <span className="flex h-9 w-9 items-center justify-center rounded-full border border-slate-200/80 bg-white text-[#0f293a] transition-all duration-300 group-hover:border-[#0f766e] group-hover:bg-[#0f766e] group-hover:text-white">
-                      <ArrowRightIcon className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5" />
+                    <span className="flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200/80 bg-white text-[#0f293a] transition-all duration-300 group-hover:border-[#0f766e] group-hover:bg-[#0f766e] group-hover:text-white">
+                      <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5" />
                     </span>
                   </div>
                 </div>

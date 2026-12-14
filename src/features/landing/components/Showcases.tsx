@@ -54,7 +54,7 @@ export function Showcases() {
                 ].map((tag) => (
                   <span
                     key={tag}
-                    className="rounded-full border border-teal-100 bg-white px-3.5 py-1.5 text-xs font-medium text-[#1e3a5f] transition-all duration-300 hover:-translate-y-0.5 hover:border-teal-200"
+                    className="rounded-md border border-teal-100 bg-white px-3 py-1.5 text-xs font-medium text-[#1e3a5f] transition-all duration-200 hover:-translate-y-0.5 hover:border-teal-200"
                   >
                     {tag}
                   </span>
@@ -83,7 +83,7 @@ export function Showcases() {
               </p>
 
               {/* Interactive 86'd Toggle */}
-              <div className="paper-card mt-7 flex flex-wrap items-center justify-between gap-4 rounded-2xl p-4">
+              <div className="paper-card mt-7 flex flex-wrap items-center justify-between gap-4 rounded-xl p-4">
                 <div>
                   <p
                     className={`text-sm font-semibold transition ${
@@ -99,7 +99,7 @@ export function Showcases() {
                 <button
                   type="button"
                   onClick={() => setSoldOut((v) => !v)}
-                  className={`rounded-full px-4 py-1.5 font-mono text-xs font-semibold transition-all duration-200 active:scale-95 ${
+                  className={`rounded-md px-3.5 py-1.5 font-mono text-xs font-semibold transition-all duration-200 active:scale-95 ${
                     soldOut
                       ? "bg-rose-100 text-rose-700"
                       : "bg-[#f0fdfa] text-[#0f766e] ring-1 ring-teal-200 hover:bg-teal-50"
