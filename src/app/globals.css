@@ -169,13 +169,69 @@ body {
   animation: nav-in 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateX(16px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+.animate-toast-in {
+  animation: toast-in 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes dialog-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes backdrop-in {
+  from {
+    opacity: 0;
+  }
+}
+
+.animate-dialog-in {
+  animation: dialog-in 0.22s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-dialog-in::backdrop {
+  animation: backdrop-in 0.2s ease-out both;
+}
+
+@keyframes toast-timer {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0);
+  }
+}
+
+.animate-toast-timer {
+  animation: toast-timer linear forwards;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .animate-hero-reveal,
   .animate-art-reveal,
   .animate-nav-in,
   .animate-float,
   .animate-fade-up,
-  .animate-pulse-soft {
+  .animate-pulse-soft,
+  .animate-toast-in,
+  .animate-dialog-in,
+  .animate-dialog-in::backdrop {
     animation: none !important;
     filter: none !important;
   }

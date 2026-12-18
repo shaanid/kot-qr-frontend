@@ -1,5 +1,5 @@
-import { Shell } from "@/features/admin";
+import { Account, Shell } from "@/features/admin";
 
 export default function AdminPanelLayout({ children }: LayoutProps<"/admin">) {
-  return <Shell>{children}</Shell>;
+  return <Shell account={<Account />}>{children}</Shell>;
 }
