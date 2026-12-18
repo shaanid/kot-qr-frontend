@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { LoginView } from "@/features/admin";
+import { Login } from "@/features/admin";
 
 export const metadata: Metadata = {
   title: "Admin Login — BRINE",
@@ -8,5 +8,5 @@ export const metadata: Metadata = {
 };
 
 export default function AdminLoginPage() {
-  return <LoginView />;
+  return <Login />;
 }

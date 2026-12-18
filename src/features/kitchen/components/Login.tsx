@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowLeft, Clock, Flame, Zap } from "lucide-react";
 import { BrineLogo } from "@/components/ui/Logo";
 import kitchenArt from "../../../../public/images/kitchen-login.jpg";
-import { KitchenLoginForm } from "./KitchenLoginForm";
+import { LoginForm } from "./LoginForm";
 
 const KDS_PILLS = [
   { label: "Station Routing", Icon: Flame },
@@ -11,7 +11,7 @@ const KDS_PILLS = [
   { label: "Instant 86'd Sync", Icon: Zap },
 ];
 
-export function KitchenLoginView() {
+export function Login() {
   return (
     <div className="relative flex min-h-screen flex-col overflow-hidden bg-gradient-to-br from-[#f2f9f7] via-[#f7faf9] to-[#ecf6f3] text-[#0f293a]">
       {/* Subtle Sunlit Coastal Ambient Washes */}
@@ -65,7 +65,7 @@ export function KitchenLoginView() {
                 </p>
               </div>
 
-              <KitchenLoginForm />
+              <LoginForm />
             </div>
           </div>
 

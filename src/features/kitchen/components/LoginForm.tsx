@@ -10,7 +10,7 @@ import {
   Mail,
 } from "lucide-react";
 
-export function KitchenLoginForm() {
+export function LoginForm() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);

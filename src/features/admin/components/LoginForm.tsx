@@ -6,8 +6,6 @@ import {
   CheckCircle2,
   Eye,
   EyeOff,
-  Lock,
-  Mail,
 } from "lucide-react";
 
 export function LoginForm() {
@@ -52,7 +50,7 @@ export function LoginForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} noValidate className="space-y-4">
+    <form onSubmit={handleSubmit} noValidate className="space-y-5">
       {error && (
         <div
           role="alert"
@@ -72,49 +70,59 @@ export function LoginForm() {
         </div>
       )}
 
-      <div className="relative">
-        <Mail className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
+      <div>
+        <label
+          htmlFor="admin-email"
+          className="text-sm font-medium text-[#0f293a]"
+        >
+          Email
+        </label>
         <input
           id="admin-email"
           name="email"
           type="email"
           autoComplete="email"
-          aria-label="Email"
           required
           value={email}
           onChange={(e) => setEmail(e.target.value)}
-          placeholder="Email address"
-          className="w-full rounded-lg border border-slate-200 bg-white py-3 pl-10 pr-4 text-sm text-[#0f293a] placeholder:text-slate-400 transition hover:border-slate-300 focus:border-[#0f766e] focus:outline-none focus:ring-4 focus:ring-teal-500/10"
+          placeholder="you@restaurant.com"
+          className="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-[#0f293a] placeholder:text-slate-400 transition hover:border-slate-400 focus:border-[#0f766e] focus:outline-none focus:ring-4 focus:ring-teal-600/10"
         />
       </div>
 
-      <div className="relative">
-        <Lock className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-        <input
-          id="admin-password"
-          name="password"
-          type={showPassword ? "text" : "password"}
-          autoComplete="current-password"
-          aria-label="Password"
-          required
-          value={password}
-          onChange={(e) => setPassword(e.target.value)}
-          placeholder="Password"
-          className="w-full rounded-lg border border-slate-200 bg-white py-3 pl-10 pr-11 text-sm text-[#0f293a] placeholder:text-slate-400 transition hover:border-slate-300 focus:border-[#0f766e] focus:outline-none focus:ring-4 focus:ring-teal-500/10"
-        />
-        <button
-          type="button"
-          onClick={() => setShowPassword((prev) => !prev)}
-          aria-label={showPassword ? "Hide password" : "Show password"}
-          aria-pressed={showPassword}
-          className="absolute right-2.5 top-1/2 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-md text-slate-400 transition hover:bg-slate-100 hover:text-[#0f293a]"
+      <div>
+        <label
+          htmlFor="admin-password"
+          className="text-sm font-medium text-[#0f293a]"
         >
-          {showPassword ? (
-            <EyeOff className="h-4 w-4" />
-          ) : (
-            <Eye className="h-4 w-4" />
-          )}
-        </button>
+          Password
+        </label>
+        <div className="relative mt-1.5">
+          <input
+            id="admin-password"
+            name="password"
+            type={showPassword ? "text" : "password"}
+            autoComplete="current-password"
+            required
+            value={password}
+            onChange={(e) => setPassword(e.target.value)}
+            placeholder="••••••••"
+            className="w-full rounded-lg border border-slate-300 bg-white py-2.5 pl-3.5 pr-11 text-sm text-[#0f293a] placeholder:text-slate-400 transition hover:border-slate-400 focus:border-[#0f766e] focus:outline-none focus:ring-4 focus:ring-teal-600/10"
+          />
+          <button
+            type="button"
+            onClick={() => setShowPassword((prev) => !prev)}
+            aria-label={showPassword ? "Hide password" : "Show password"}
+            aria-pressed={showPassword}
+            className="absolute right-1.5 top-1/2 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-md text-slate-400 transition hover:bg-slate-100 hover:text-[#0f293a]"
+          >
+            {showPassword ? (
+              <EyeOff className="h-4 w-4" />
+            ) : (
+              <Eye className="h-4 w-4" />
+            )}
+          </button>
+        </div>
       </div>
 
       <div className="flex items-center justify-between pt-0.5 text-xs">
@@ -139,7 +147,7 @@ export function LoginForm() {
       <button
         type="submit"
         disabled={isSubmitting}
-        className="group mt-1 flex w-full items-center justify-center gap-2 rounded-lg bg-[#0f766e] px-5 py-3 text-sm font-semibold text-white shadow-[0_10px_24px_-6px_rgba(15,118,110,0.4)] transition-all duration-200 hover:bg-[#115e59] active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-65"
+        className="group mt-1 flex w-full items-center justify-center gap-2 rounded-lg bg-[#0f766e] px-5 py-3 text-sm font-semibold text-white transition-all duration-200 hover:bg-[#115e59] active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-65"
       >
         {isSubmitting ? (
           <>

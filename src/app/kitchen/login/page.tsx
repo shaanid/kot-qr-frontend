@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { KitchenLoginView } from "@/features/kitchen";
+import { Login } from "@/features/kitchen";
 
 export const metadata: Metadata = {
   title: "Kitchen Login — BRINE",
@@ -8,5 +8,5 @@ export const metadata: Metadata = {
 };
 
 export default function KitchenLoginPage() {
-  return <KitchenLoginView />;
+  return <Login />;
 }

@@ -1,2 +1,2 @@
-export { KitchenLoginView } from "./components/KitchenLoginView";
+export { Login } from "./components/Login";
 
